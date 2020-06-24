@@ -41,6 +41,28 @@
         `job-state-reasons (keyword) = job-incoming`<br>
         `job-uuid (uri) = urn:uuid:30c719c0-499f-11d5-8004-f4a997cf9d6c`<br>
 
+## sample3<br>
+因为打印机不支持text/plain格式，所以这个一个打印失败的sample<br>
+`$ ipptool -v -t -f ./tess-print-job.test -d filetype=text/plain ipp://Canoncf9d6c.local:631/ipp/print print-job.test `<br>
+`"print-job.test":`<br>
+    `Print-Job:`<br>
+        `attributes-charset (charset) = utf-8`<br>
+        `attributes-natural-language (naturalLanguage) = en`<br>
+        `printer-uri (uri) = ipp://Canoncf9d6c.local:631/ipp/print`<br>
+        `requesting-user-name (nameWithoutLanguage) = tess`<br>
+        `document-format (mimeMediaType) = text/plain`<br>
+        `copies (integer) = 1`<br>
+    `Print file using Print-Job                                           [FAIL]`<br>
+        `RECEIVED: 75 bytes in response`<br>
+        `status-code = client-error-document-format-not-supported (client-error-document-format-not-supported)`<br>
+        `attributes-charset (charset) = utf-8`<br>
+        `attributes-natural-language (naturalLanguage) = zh-cn`<br>
+        `EXPECTED: STATUS successful-ok (got client-error-document-format-not-supported)`<br>
+        `EXPECTED: STATUS successful-ok-ignored-or-substituted-attributes (got client-error-document-format-not-supported)`<br>
+        `EXPECTED: job-id`<br>
+        `EXPECTED: job-uri`<br>
+
+
 # 获取JOB的状态 <br>
 `$ ipptool ipp://Canoncf9d6c.local:631/ipp/print get-completed-jobs.test` <br>
 `job-id job-state job-name job-originating-user-name job-media-sheets-completed`<br>
