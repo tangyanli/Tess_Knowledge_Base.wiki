@@ -1,0 +1,1069 @@
+$ipptool -v -tI ipp://Canoncf9d6c.local:631/ipp/print get-printer-attributes-suite.test.txt 1>tmp.log
+"get-printer-attributes-suite.test.txt":
+    Get-Printer-Attributes:
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = en
+        printer-uri (uri) = ipp://Canoncf9d6c.local:631/ipp/print
+    Get-Printer-Attributes (no requested-attributes)                     [PASS]
+        RECEIVED: 9414 bytes in response
+        status-code = successful-ok (successful-ok)
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = zh-cn
+        printer-uri-supported (1setOf uri) = ipp://Canoncf9d6c.local:631/ipp/print,ipp://Canoncf9d6c.local:631/ipp
+        uri-security-supported (1setOf keyword) = none,none
+        uri-authentication-supported (1setOf keyword) = none,none
+        printer-name (nameWithoutLanguage) = MF745C/746C
+        printer-location (textWithoutLanguage) = dev
+        printer-info (textWithoutLanguage) = http://www.canon.com
+        printer-more-info (uri) = http://Canoncf9d6c.local:80/airprint.html
+        printer-make-and-model (textWithoutLanguage) = CNMF745C/746C
+        printer-state (enum) = idle
+        printer-state-reasons (keyword) = none
+        ipp-versions-supported (1setOf keyword) = 2.0,1.1,1.0
+        ipp-features-supported (keyword) = airprint-1.8
+        operations-supported (1setOf enum) = Print-Job,Validate-Job,Create-Job,Send-Document,Cancel-Job,Get-Job-Attributes,Get-Jobs,Get-Printer-Attributes,Identify-Printer
+        charset-configured (charset) = utf-8
+        charset-supported (charset) = utf-8
+        color-supported (boolean) = true
+        compression-supported (keyword) = none
+        copies-default (integer) = 1
+        copies-supported (rangeOfInteger) = 1-99
+        document-format-default (mimeMediaType) = application/octet-stream
+        document-format-supported (1setOf mimeMediaType) = application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf
+        generated-natural-language-supported (naturalLanguage) = zh-cn
+        jpeg-features-supported (keyword) = none
+        jpeg-k-octets-supported (rangeOfInteger) = 0-51200
+        jpeg-x-dimension-supported (rangeOfInteger) = 0-15000
+        jpeg-y-dimension-supported (rangeOfInteger) = 1-15000
+        media-default (keyword) = iso_a4_210x297mm
+        media-supported (1setOf keyword) = custom_min_76.2x127mm,custom_max_216x355.6mm,iso_a4_210x297mm,iso_a5_148x210mm,jis_b5_182x257mm,om_juuro-ku-kai_198x275mm,iso_dl_110x220mm,iso_c5_162x229mm,na_letter_8.5x11in,na_legal_8.5x14in,na_invoice_5.5x8.5in,na_executive_7.25x10.5in,na_foolscap_8.5x13in,om_officio_215.9x317.5mm,na_number-10_4.125x9.5in,na_monarch_3.875x7.5in,na_govt-letter_8x10in,na_govt-legal_8x13in,om_indian-legal_215x345mm,om_a-foolscap_205.7x337.8mm,na_oficio_8.5x13.4in,om_f4a_215.9x342.9mm,na_index-3x5_3x5in
+        media-bottom-margin-supported (integer) = 500
+        media-left-margin-supported (integer) = 500
+        media-right-margin-supported (integer) = 500
+        media-top-margin-supported (integer) = 500
+        multiple-document-jobs-supported (boolean) = false
+        natural-language-configured (naturalLanguage) = zh-cn
+        orientation-requested-default (enum) = portrait
+        orientation-requested-supported (1setOf enum) = portrait,landscape,reverse-landscape,reverse-portrait,none
+        pdl-override-supported (keyword) = attempted
+        printer-device-id (textWithoutLanguage) = MFG:Canon;MDL:MF746C PS3;CLS:PRINTER;DES:Canon MF746C PS3;CID:CA_PS3_COLOR_OIP;CMD:LIPSLX,CPCA;PESP:V1;
+        printer-icons (1setOf uri) = http://Canoncf9d6c.local:80/en/media/dev_icon_128x128.png,http://Canoncf9d6c.local:80/en/media/dev_icon_512x512.png
+        printer-is-accepting-jobs (boolean) = true
+        print-quality-default (enum) = normal
+        print-quality-supported (1setOf enum) = draft,normal
+        printer-resolution-default (resolution) = 300dpi
+        printer-resolution-supported (resolution) = 300dpi
+        printer-up-time (integer) = 5870
+        printer-uuid (uri) = urn:uuid:6d4ff0ce-6b11-11d8-8020-f4a997cf9d6c
+        queued-job-count (integer) = 0
+        urf-supported (1setOf keyword) = ADOBERGB24,CP255,DM1,PQ4,RS300,SRGB24,W8-16,FN3,IS1-4,OB10-40,V1.4
+        pdf-versions-supported (keyword) = iso-32000-1_2008
+        printer-dns-sd-name (nameWithoutLanguage) = Canon MF745C/746
+        printer-firmware-name (nameWithoutLanguage) = Main Controller
+        printer-firmware-string-version (textWithoutLanguage) = 04.02
+        printer-firmware-version (octetString) = 0402\000\000\000\000\000\000\000\000\000\000\000\000
+        media-col-supported (1setOf keyword) = media-size,media-bottom-margin,media-left-margin,media-right-margin,media-top-margin,media-type,media-source,media-source-properties,media-auto-dimension
+        media-size-supported (1setOf collection) = {x-dimension=21000 y-dimension=29700},{x-dimension=14800 y-dimension=21000},{x-dimension=18200 y-dimension=25700},{x-dimension=19800 y-dimension=27500},{x-dimension=11000 y-dimension=22000},{x-dimension=16200 y-dimension=22900},{x-dimension=21590 y-dimension=27940},{x-dimension=21590 y-dimension=35560},{x-dimension=13970 y-dimension=21590},{x-dimension=18415 y-dimension=26670},{x-dimension=21590 y-dimension=33020},{x-dimension=21590 y-dimension=31750},{x-dimension=10477 y-dimension=24130},{x-dimension=9842 y-dimension=19050},{x-dimension=20320 y-dimension=25400},{x-dimension=20320 y-dimension=33020},{x-dimension=21500 y-dimension=34500},{x-dimension=20570 y-dimension=33780},{x-dimension=21590 y-dimension=34036},{x-dimension=21590 y-dimension=34290},{x-dimension=7620 y-dimension=12700},{x-dimension=7620-21600 y-dimension=12700-35560}
+        job-creation-attributes-supported (1setOf keyword) = copies,finishings,media,orientation-requested,output-bin,print-quality,printer-resolution,sides,media-col,output-mode,print-color-mode,ipp-attribute-fidelity,job-name,multiple-document-handling,page-ranges
+        media-col-default (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        print-color-mode-default (keyword) = auto
+        print-color-mode-supported (1setOf keyword) = auto,color,monochrome,auto-monochrome
+        printer-geo-location (uri) = geo:0.000000,0.000000
+        page-ranges-supported (boolean) = true
+        multiple-operation-time-out (integer) = 60
+        print-scaling-default (keyword) = auto
+        print-scaling-supported (1setOf keyword) = auto,auto-fit,fill,fit,none
+        print-content-optimize-default (keyword) = auto
+        print-content-optimize-supported (keyword) = auto
+        multiple-document-handling-default (keyword) = separate-documents-collated-copies
+        multiple-document-handling-supported (1setOf keyword) = separate-documents-collated-copies,separate-documents-uncollated-copies
+        multiple-operation-time-out-action (keyword) = abort-job
+        printer-config-change-date-time (dateTime) = 2001-05-16T09:27:23+0800
+        printer-state-change-date-time (dateTime) = 2001-05-16T11:05:13+0800
+        printer-state-change-time (integer) = 989982313
+        document-format-preferred (mimeMediaType) = application/pdf
+        printer-current-time (dateTime) = 2001-05-16T11:05:13+0800
+        printer-strings-languages-supported (naturalLanguage) = en
+        printer-strings-uri (no-value) = no-value
+        finishings-default (enum) = none
+        finishings-supported (enum) = none
+        identify-actions-default (keyword) = flash
+        identify-actions-supported (1setOf keyword) = flash,sound
+        media-col-ready (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        media-ready (keyword) = iso_a4_210x297mm
+        output-bin-default (keyword) = face-down
+        output-bin-supported (keyword) = face-down
+        pages-per-minute (integer) = 27
+        pages-per-minute-color (integer) = 27
+        printer-input-tray (1setOf octetString) = type=other;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=auto;,type=sheetFeedAutoNonRemovableTray;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=Stack\ Bypass;,type=sheetFeedAutoRemovableTray;mediafeed=29700;mediaxfeed=21000;maxcapacity=250;level=250;status=0;name=Drawer1;
+        printer-output-tray (octetString) = type=unRemovableBin;maxcapacity=150;remaining=-2;status=5;name=Tray1;stackingorder=firstToLast;pagedelivery=faceDown;
+        printer-supply-info-uri (uri) = http://Canoncf9d6c.local:80/airprint.html
+        sides-default (keyword) = one-sided
+        sides-supported (1setOf keyword) = one-sided,two-sided-long-edge,two-sided-short-edge
+        number-up-default (integer) = 1
+        number-up-supported (1setOf integer) = 1,2,4,6,8,9,16
+        presentation-direction-number-up-default (keyword) = toright-tobottom
+        presentation-direction-number-up-supported (1setOf keyword) = toright-tobottom,toleft-tobottom
+        landscape-orientation-requested-preferred (enum) = 4
+        marker-colors (1setOf nameWithoutLanguage) = #000000,#00FFFF,#FF00FF,#FFFF00
+        marker-high-levels (1setOf integer) = 100,100,100,100
+        marker-levels (1setOf integer) = 88,90,90,88
+        marker-low-levels (1setOf integer) = 7,7,7,7
+        marker-names (1setOf nameWithoutLanguage) = Canon Cartridge 055 Black Toner,Canon Cartridge 055 Cyan Toner,Canon Cartridge 055 Magenta To,Canon Cartridge 055 Yellow Ton
+        marker-types (1setOf keyword) = toner,toner,toner,toner
+        media-source-supported (1setOf keyword) = auto,by-pass-tray,tray-1
+        media-type-supported (1setOf keyword) = stationery,stationery-lightweight,stationery-heavyweight,envelope,labels
+        output-mode-default (keyword) = auto
+        output-mode-supported (1setOf keyword) = auto,monochrome,auto-monochrome,color
+        pdf-k-octets-supported (rangeOfInteger) = 0-256000
+        printer-kind (1setOf keyword) = document,envelope,postcard
+        finishings-col-database (collection) = {finishing-template=none}
+        finishings-col-default (collection) = {finishing-template=none}
+        finishings-col-ready (collection) = {finishing-template=none}
+        finishings-col-supported (keyword) = finishing-template
+        finishings-ready (enum) = none
+        finishing-template-supported (keyword) = none
+        job-pages-per-set-supported (boolean) = true
+        overrides-supported (1setOf keyword) = media,media-col,document-numbers,pages
+        pwg-raster-document-sheet-back (keyword) = normal
+        pwg-raster-document-resolution-supported (resolution) = 300dpi
+        pwg-raster-document-type-supported (1setOf keyword) = srgb_8,sgray_8,rgb_8
+        mopria-certified (textWithoutLanguage) = 1.3
+        print_wfds (nameWithoutLanguage) = T
+    Get-Printer-Attributes:
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = en
+        printer-uri (uri) = ipp://Canoncf9d6c.local:631/ipp/print
+        requested-attributes (keyword) = all
+    Get-Printer-Attributes (requested-attributes='all')                  [PASS]
+        RECEIVED: 9414 bytes in response
+        status-code = successful-ok (successful-ok)
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = zh-cn
+        printer-uri-supported (1setOf uri) = ipp://Canoncf9d6c.local:631/ipp/print,ipp://Canoncf9d6c.local:631/ipp
+        uri-security-supported (1setOf keyword) = none,none
+        uri-authentication-supported (1setOf keyword) = none,none
+        printer-name (nameWithoutLanguage) = MF745C/746C
+        printer-location (textWithoutLanguage) = dev
+        printer-info (textWithoutLanguage) = http://www.canon.com
+        printer-more-info (uri) = http://Canoncf9d6c.local:80/airprint.html
+        printer-make-and-model (textWithoutLanguage) = CNMF745C/746C
+        printer-state (enum) = idle
+        printer-state-reasons (keyword) = none
+        ipp-versions-supported (1setOf keyword) = 2.0,1.1,1.0
+        ipp-features-supported (keyword) = airprint-1.8
+        operations-supported (1setOf enum) = Print-Job,Validate-Job,Create-Job,Send-Document,Cancel-Job,Get-Job-Attributes,Get-Jobs,Get-Printer-Attributes,Identify-Printer
+        charset-configured (charset) = utf-8
+        charset-supported (charset) = utf-8
+        color-supported (boolean) = true
+        compression-supported (keyword) = none
+        copies-default (integer) = 1
+        copies-supported (rangeOfInteger) = 1-99
+        document-format-default (mimeMediaType) = application/octet-stream
+        document-format-supported (1setOf mimeMediaType) = application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf
+        generated-natural-language-supported (naturalLanguage) = zh-cn
+        jpeg-features-supported (keyword) = none
+        jpeg-k-octets-supported (rangeOfInteger) = 0-51200
+        jpeg-x-dimension-supported (rangeOfInteger) = 0-15000
+        jpeg-y-dimension-supported (rangeOfInteger) = 1-15000
+        media-default (keyword) = iso_a4_210x297mm
+        media-supported (1setOf keyword) = custom_min_76.2x127mm,custom_max_216x355.6mm,iso_a4_210x297mm,iso_a5_148x210mm,jis_b5_182x257mm,om_juuro-ku-kai_198x275mm,iso_dl_110x220mm,iso_c5_162x229mm,na_letter_8.5x11in,na_legal_8.5x14in,na_invoice_5.5x8.5in,na_executive_7.25x10.5in,na_foolscap_8.5x13in,om_officio_215.9x317.5mm,na_number-10_4.125x9.5in,na_monarch_3.875x7.5in,na_govt-letter_8x10in,na_govt-legal_8x13in,om_indian-legal_215x345mm,om_a-foolscap_205.7x337.8mm,na_oficio_8.5x13.4in,om_f4a_215.9x342.9mm,na_index-3x5_3x5in
+        media-bottom-margin-supported (integer) = 500
+        media-left-margin-supported (integer) = 500
+        media-right-margin-supported (integer) = 500
+        media-top-margin-supported (integer) = 500
+        multiple-document-jobs-supported (boolean) = false
+        natural-language-configured (naturalLanguage) = zh-cn
+        orientation-requested-default (enum) = portrait
+        orientation-requested-supported (1setOf enum) = portrait,landscape,reverse-landscape,reverse-portrait,none
+        pdl-override-supported (keyword) = attempted
+        printer-device-id (textWithoutLanguage) = MFG:Canon;MDL:MF746C PS3;CLS:PRINTER;DES:Canon MF746C PS3;CID:CA_PS3_COLOR_OIP;CMD:LIPSLX,CPCA;PESP:V1;
+        printer-icons (1setOf uri) = http://Canoncf9d6c.local:80/en/media/dev_icon_128x128.png,http://Canoncf9d6c.local:80/en/media/dev_icon_512x512.png
+        printer-is-accepting-jobs (boolean) = true
+        print-quality-default (enum) = normal
+        print-quality-supported (1setOf enum) = draft,normal
+        printer-resolution-default (resolution) = 300dpi
+        printer-resolution-supported (resolution) = 300dpi
+        printer-up-time (integer) = 5871
+        printer-uuid (uri) = urn:uuid:6d4ff0ce-6b11-11d8-8020-f4a997cf9d6c
+        queued-job-count (integer) = 0
+        urf-supported (1setOf keyword) = ADOBERGB24,CP255,DM1,PQ4,RS300,SRGB24,W8-16,FN3,IS1-4,OB10-40,V1.4
+        pdf-versions-supported (keyword) = iso-32000-1_2008
+        printer-dns-sd-name (nameWithoutLanguage) = Canon MF745C/746
+        printer-firmware-name (nameWithoutLanguage) = Main Controller
+        printer-firmware-string-version (textWithoutLanguage) = 04.02
+        printer-firmware-version (octetString) = 0402\000\000\000\000\000\000\000\000\000\000\000\000
+        media-col-supported (1setOf keyword) = media-size,media-bottom-margin,media-left-margin,media-right-margin,media-top-margin,media-type,media-source,media-source-properties,media-auto-dimension
+        media-size-supported (1setOf collection) = {x-dimension=21000 y-dimension=29700},{x-dimension=14800 y-dimension=21000},{x-dimension=18200 y-dimension=25700},{x-dimension=19800 y-dimension=27500},{x-dimension=11000 y-dimension=22000},{x-dimension=16200 y-dimension=22900},{x-dimension=21590 y-dimension=27940},{x-dimension=21590 y-dimension=35560},{x-dimension=13970 y-dimension=21590},{x-dimension=18415 y-dimension=26670},{x-dimension=21590 y-dimension=33020},{x-dimension=21590 y-dimension=31750},{x-dimension=10477 y-dimension=24130},{x-dimension=9842 y-dimension=19050},{x-dimension=20320 y-dimension=25400},{x-dimension=20320 y-dimension=33020},{x-dimension=21500 y-dimension=34500},{x-dimension=20570 y-dimension=33780},{x-dimension=21590 y-dimension=34036},{x-dimension=21590 y-dimension=34290},{x-dimension=7620 y-dimension=12700},{x-dimension=7620-21600 y-dimension=12700-35560}
+        job-creation-attributes-supported (1setOf keyword) = copies,finishings,media,orientation-requested,output-bin,print-quality,printer-resolution,sides,media-col,output-mode,print-color-mode,ipp-attribute-fidelity,job-name,multiple-document-handling,page-ranges
+        media-col-default (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        print-color-mode-default (keyword) = auto
+        print-color-mode-supported (1setOf keyword) = auto,color,monochrome,auto-monochrome
+        printer-geo-location (uri) = geo:0.000000,0.000000
+        page-ranges-supported (boolean) = true
+        multiple-operation-time-out (integer) = 60
+        print-scaling-default (keyword) = auto
+        print-scaling-supported (1setOf keyword) = auto,auto-fit,fill,fit,none
+        print-content-optimize-default (keyword) = auto
+        print-content-optimize-supported (keyword) = auto
+        multiple-document-handling-default (keyword) = separate-documents-collated-copies
+        multiple-document-handling-supported (1setOf keyword) = separate-documents-collated-copies,separate-documents-uncollated-copies
+        multiple-operation-time-out-action (keyword) = abort-job
+        printer-config-change-date-time (dateTime) = 2001-05-16T09:27:23+0800
+        printer-state-change-date-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-state-change-time (integer) = 989982314
+        document-format-preferred (mimeMediaType) = application/pdf
+        printer-current-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-strings-languages-supported (naturalLanguage) = en
+        printer-strings-uri (no-value) = no-value
+        finishings-default (enum) = none
+        finishings-supported (enum) = none
+        identify-actions-default (keyword) = flash
+        identify-actions-supported (1setOf keyword) = flash,sound
+        media-col-ready (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        media-ready (keyword) = iso_a4_210x297mm
+        output-bin-default (keyword) = face-down
+        output-bin-supported (keyword) = face-down
+        pages-per-minute (integer) = 27
+        pages-per-minute-color (integer) = 27
+        printer-input-tray (1setOf octetString) = type=other;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=auto;,type=sheetFeedAutoNonRemovableTray;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=Stack\ Bypass;,type=sheetFeedAutoRemovableTray;mediafeed=29700;mediaxfeed=21000;maxcapacity=250;level=250;status=0;name=Drawer1;
+        printer-output-tray (octetString) = type=unRemovableBin;maxcapacity=150;remaining=-2;status=5;name=Tray1;stackingorder=firstToLast;pagedelivery=faceDown;
+        printer-supply-info-uri (uri) = http://Canoncf9d6c.local:80/airprint.html
+        sides-default (keyword) = one-sided
+        sides-supported (1setOf keyword) = one-sided,two-sided-long-edge,two-sided-short-edge
+        number-up-default (integer) = 1
+        number-up-supported (1setOf integer) = 1,2,4,6,8,9,16
+        presentation-direction-number-up-default (keyword) = toright-tobottom
+        presentation-direction-number-up-supported (1setOf keyword) = toright-tobottom,toleft-tobottom
+        landscape-orientation-requested-preferred (enum) = 4
+        marker-colors (1setOf nameWithoutLanguage) = #000000,#00FFFF,#FF00FF,#FFFF00
+        marker-high-levels (1setOf integer) = 100,100,100,100
+        marker-levels (1setOf integer) = 88,90,90,88
+        marker-low-levels (1setOf integer) = 7,7,7,7
+        marker-names (1setOf nameWithoutLanguage) = Canon Cartridge 055 Black Toner,Canon Cartridge 055 Cyan Toner,Canon Cartridge 055 Magenta To,Canon Cartridge 055 Yellow Ton
+        marker-types (1setOf keyword) = toner,toner,toner,toner
+        media-source-supported (1setOf keyword) = auto,by-pass-tray,tray-1
+        media-type-supported (1setOf keyword) = stationery,stationery-lightweight,stationery-heavyweight,envelope,labels
+        output-mode-default (keyword) = auto
+        output-mode-supported (1setOf keyword) = auto,monochrome,auto-monochrome,color
+        pdf-k-octets-supported (rangeOfInteger) = 0-256000
+        printer-kind (1setOf keyword) = document,envelope,postcard
+        finishings-col-database (collection) = {finishing-template=none}
+        finishings-col-default (collection) = {finishing-template=none}
+        finishings-col-ready (collection) = {finishing-template=none}
+        finishings-col-supported (keyword) = finishing-template
+        finishings-ready (enum) = none
+        finishing-template-supported (keyword) = none
+        job-pages-per-set-supported (boolean) = true
+        overrides-supported (1setOf keyword) = media,media-col,document-numbers,pages
+        pwg-raster-document-sheet-back (keyword) = normal
+        pwg-raster-document-resolution-supported (resolution) = 300dpi
+        pwg-raster-document-type-supported (1setOf keyword) = srgb_8,sgray_8,rgb_8
+        mopria-certified (textWithoutLanguage) = 1.3
+        print_wfds (nameWithoutLanguage) = T
+    Get-Printer-Attributes:
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = en
+        printer-uri (uri) = ipp://Canoncf9d6c.local:631/ipp/print
+        requested-attributes (1setOf keyword) = all,media-col-database
+    Get-Printer-Attributes (requested-attributes='all','media-col-databa [PASS]
+        RECEIVED: 194274 bytes in response
+        status-code = successful-ok (successful-ok)
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = zh-cn
+        printer-uri-supported (1setOf uri) = ipp://Canoncf9d6c.local:631/ipp/print,ipp://Canoncf9d6c.local:631/ipp
+        uri-security-supported (1setOf keyword) = none,none
+        uri-authentication-supported (1setOf keyword) = none,none
+        printer-name (nameWithoutLanguage) = MF745C/746C
+        printer-location (textWithoutLanguage) = dev
+        printer-info (textWithoutLanguage) = http://www.canon.com
+        printer-more-info (uri) = http://Canoncf9d6c.local:80/airprint.html
+        printer-make-and-model (textWithoutLanguage) = CNMF745C/746C
+        printer-state (enum) = idle
+        printer-state-reasons (keyword) = none
+        ipp-versions-supported (1setOf keyword) = 2.0,1.1,1.0
+        ipp-features-supported (keyword) = airprint-1.8
+        operations-supported (1setOf enum) = Print-Job,Validate-Job,Create-Job,Send-Document,Cancel-Job,Get-Job-Attributes,Get-Jobs,Get-Printer-Attributes,Identify-Printer
+        charset-configured (charset) = utf-8
+        charset-supported (charset) = utf-8
+        color-supported (boolean) = true
+        compression-supported (keyword) = none
+        copies-default (integer) = 1
+        copies-supported (rangeOfInteger) = 1-99
+        document-format-default (mimeMediaType) = application/octet-stream
+        document-format-supported (1setOf mimeMediaType) = application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf
+        generated-natural-language-supported (naturalLanguage) = zh-cn
+        jpeg-features-supported (keyword) = none
+        jpeg-k-octets-supported (rangeOfInteger) = 0-51200
+        jpeg-x-dimension-supported (rangeOfInteger) = 0-15000
+        jpeg-y-dimension-supported (rangeOfInteger) = 1-15000
+        media-default (keyword) = iso_a4_210x297mm
+        media-supported (1setOf keyword) = custom_min_76.2x127mm,custom_max_216x355.6mm,iso_a4_210x297mm,iso_a5_148x210mm,jis_b5_182x257mm,om_juuro-ku-kai_198x275mm,iso_dl_110x220mm,iso_c5_162x229mm,na_letter_8.5x11in,na_legal_8.5x14in,na_invoice_5.5x8.5in,na_executive_7.25x10.5in,na_foolscap_8.5x13in,om_officio_215.9x317.5mm,na_number-10_4.125x9.5in,na_monarch_3.875x7.5in,na_govt-letter_8x10in,na_govt-legal_8x13in,om_indian-legal_215x345mm,om_a-foolscap_205.7x337.8mm,na_oficio_8.5x13.4in,om_f4a_215.9x342.9mm,na_index-3x5_3x5in
+        media-bottom-margin-supported (integer) = 500
+        media-left-margin-supported (integer) = 500
+        media-right-margin-supported (integer) = 500
+        media-top-margin-supported (integer) = 500
+        multiple-document-jobs-supported (boolean) = false
+        natural-language-configured (naturalLanguage) = zh-cn
+        orientation-requested-default (enum) = portrait
+        orientation-requested-supported (1setOf enum) = portrait,landscape,reverse-landscape,reverse-portrait,none
+        pdl-override-supported (keyword) = attempted
+        printer-device-id (textWithoutLanguage) = MFG:Canon;MDL:MF746C PS3;CLS:PRINTER;DES:Canon MF746C PS3;CID:CA_PS3_COLOR_OIP;CMD:LIPSLX,CPCA;PESP:V1;
+        printer-icons (1setOf uri) = http://Canoncf9d6c.local:80/en/media/dev_icon_128x128.png,http://Canoncf9d6c.local:80/en/media/dev_icon_512x512.png
+        printer-is-accepting-jobs (boolean) = true
+        print-quality-default (enum) = normal
+        print-quality-supported (1setOf enum) = draft,normal
+        printer-resolution-default (resolution) = 300dpi
+        printer-resolution-supported (resolution) = 300dpi
+        printer-up-time (integer) = 5871
+        printer-uuid (uri) = urn:uuid:6d4ff0ce-6b11-11d8-8020-f4a997cf9d6c
+        queued-job-count (integer) = 0
+        urf-supported (1setOf keyword) = ADOBERGB24,CP255,DM1,PQ4,RS300,SRGB24,W8-16,FN3,IS1-4,OB10-40,V1.4
+        pdf-versions-supported (keyword) = iso-32000-1_2008
+        printer-dns-sd-name (nameWithoutLanguage) = Canon MF745C/746
+        printer-firmware-name (nameWithoutLanguage) = Main Controller
+        printer-firmware-string-version (textWithoutLanguage) = 04.02
+        printer-firmware-version (octetString) = 0402\000\000\000\000\000\000\000\000\000\000\000\000
+        media-col-supported (1setOf keyword) = media-size,media-bottom-margin,media-left-margin,media-right-margin,media-top-margin,media-type,media-source,media-source-properties,media-auto-dimension
+        media-size-supported (1setOf collection) = {x-dimension=21000 y-dimension=29700},{x-dimension=14800 y-dimension=21000},{x-dimension=18200 y-dimension=25700},{x-dimension=19800 y-dimension=27500},{x-dimension=11000 y-dimension=22000},{x-dimension=16200 y-dimension=22900},{x-dimension=21590 y-dimension=27940},{x-dimension=21590 y-dimension=35560},{x-dimension=13970 y-dimension=21590},{x-dimension=18415 y-dimension=26670},{x-dimension=21590 y-dimension=33020},{x-dimension=21590 y-dimension=31750},{x-dimension=10477 y-dimension=24130},{x-dimension=9842 y-dimension=19050},{x-dimension=20320 y-dimension=25400},{x-dimension=20320 y-dimension=33020},{x-dimension=21500 y-dimension=34500},{x-dimension=20570 y-dimension=33780},{x-dimension=21590 y-dimension=34036},{x-dimension=21590 y-dimension=34290},{x-dimension=7620 y-dimension=12700},{x-dimension=7620-21600 y-dimension=12700-35560}
+        job-creation-attributes-supported (1setOf keyword) = copies,finishings,media,orientation-requested,output-bin,print-quality,printer-resolution,sides,media-col,output-mode,print-color-mode,ipp-attribute-fidelity,job-name,multiple-document-handling,page-ranges
+        media-col-default (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        print-color-mode-default (keyword) = auto
+        print-color-mode-supported (1setOf keyword) = auto,color,monochrome,auto-monochrome
+        printer-geo-location (uri) = geo:0.000000,0.000000
+        page-ranges-supported (boolean) = true
+        multiple-operation-time-out (integer) = 60
+        print-scaling-default (keyword) = auto
+        print-scaling-supported (1setOf keyword) = auto,auto-fit,fill,fit,none
+        print-content-optimize-default (keyword) = auto
+        print-content-optimize-supported (keyword) = auto
+        multiple-document-handling-default (keyword) = separate-documents-collated-copies
+        multiple-document-handling-supported (1setOf keyword) = separate-documents-collated-copies,separate-documents-uncollated-copies
+        multiple-operation-time-out-action (keyword) = abort-job
+        printer-config-change-date-time (dateTime) = 2001-05-16T09:27:23+0800
+        printer-state-change-date-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-state-change-time (integer) = 989982314
+        document-format-preferred (mimeMediaType) = application/pdf
+        printer-current-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-strings-languages-supported (naturalLanguage) = en
+        printer-strings-uri (no-value) = no-value
+        finishings-default (enum) = none
+        finishings-supported (enum) = none
+        identify-actions-default (keyword) = flash
+        identify-actions-supported (1setOf keyword) = flash,sound
+        media-col-ready (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        media-ready (keyword) = iso_a4_210x297mm
+        output-bin-default (keyword) = face-down
+        output-bin-supported (keyword) = face-down
+        pages-per-minute (integer) = 27
+        pages-per-minute-color (integer) = 27
+        printer-input-tray (1setOf octetString) = type=other;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=auto;,type=sheetFeedAutoNonRemovableTray;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=Stack\ Bypass;,type=sheetFeedAutoRemovableTray;mediafeed=29700;mediaxfeed=21000;maxcapacity=250;level=250;status=0;name=Drawer1;
+        printer-output-tray (octetString) = type=unRemovableBin;maxcapacity=150;remaining=-2;status=5;name=Tray1;stackingorder=firstToLast;pagedelivery=faceDown;
+        printer-supply-info-uri (uri) = http://Canoncf9d6c.local:80/airprint.html
+        sides-default (keyword) = one-sided
+        sides-supported (1setOf keyword) = one-sided,two-sided-long-edge,two-sided-short-edge
+        number-up-default (integer) = 1
+        number-up-supported (1setOf integer) = 1,2,4,6,8,9,16
+        presentation-direction-number-up-default (keyword) = toright-tobottom
+        presentation-direction-number-up-supported (1setOf keyword) = toright-tobottom,toleft-tobottom
+        landscape-orientation-requested-preferred (enum) = 4
+        marker-colors (1setOf nameWithoutLanguage) = #000000,#00FFFF,#FF00FF,#FFFF00
+        marker-high-levels (1setOf integer) = 100,100,100,100
+        marker-levels (1setOf integer) = 88,90,90,88
+        marker-low-levels (1setOf integer) = 7,7,7,7
+        marker-names (1setOf nameWithoutLanguage) = Canon Cartridge 055 Black Toner,Canon Cartridge 055 Cyan Toner,Canon Cartridge 055 Magenta To,Canon Cartridge 055 Yellow Ton
+        marker-types (1setOf keyword) = toner,toner,toner,toner
+        media-source-supported (1setOf keyword) = auto,by-pass-tray,tray-1
+        media-type-supported (1setOf keyword) = stationery,stationery-lightweight,stationery-heavyweight,envelope,labels
+        output-mode-default (keyword) = auto
+        output-mode-supported (1setOf keyword) = auto,monochrome,auto-monochrome,color
+        pdf-k-octets-supported (rangeOfInteger) = 0-256000
+        printer-kind (1setOf keyword) = document,envelope,postcard
+        finishings-col-database (collection) = {finishing-template=none}
+        finishings-col-default (collection) = {finishing-template=none}
+        finishings-col-ready (collection) = {finishing-template=none}
+        finishings-col-supported (keyword) = finishing-template
+        finishings-ready (enum) = none
+        finishing-template-supported (keyword) = none
+        job-pages-per-set-supported (boolean) = true
+        overrides-supported (1setOf keyword) = media,media-col,document-numbers,pages
+        pwg-raster-document-sheet-back (keyword) = normal
+        pwg-raster-document-resolution-supported (resolution) = 300dpi
+        pwg-raster-document-type-supported (1setOf keyword) = srgb_8,sgray_8,rgb_8
+        mopria-certified (textWithoutLanguage) = 1.3
+        print_wfds (nameWithoutLanguage) = T
+        media-col-database (1setOf collection) =     Get-Printer-Attributes:
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = en
+        printer-uri (uri) = ipp://Canoncf9d6c.local:631/ipp/print
+        requested-attributes (keyword) = none
+    Get-Printer-Attributes (requested-attributes='none')                 [FAIL]
+        RECEIVED: 9414 bytes in response
+        status-code = successful-ok (successful-ok)
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = zh-cn
+        printer-uri-supported (1setOf uri) = ipp://Canoncf9d6c.local:631/ipp/print,ipp://Canoncf9d6c.local:631/ipp
+        uri-security-supported (1setOf keyword) = none,none
+        uri-authentication-supported (1setOf keyword) = none,none
+        printer-name (nameWithoutLanguage) = MF745C/746C
+        printer-location (textWithoutLanguage) = dev
+        printer-info (textWithoutLanguage) = http://www.canon.com
+        printer-more-info (uri) = http://Canoncf9d6c.local:80/airprint.html
+        printer-make-and-model (textWithoutLanguage) = CNMF745C/746C
+        printer-state (enum) = idle
+        printer-state-reasons (keyword) = none
+        ipp-versions-supported (1setOf keyword) = 2.0,1.1,1.0
+        ipp-features-supported (keyword) = airprint-1.8
+        operations-supported (1setOf enum) = Print-Job,Validate-Job,Create-Job,Send-Document,Cancel-Job,Get-Job-Attributes,Get-Jobs,Get-Printer-Attributes,Identify-Printer
+        charset-configured (charset) = utf-8
+        charset-supported (charset) = utf-8
+        color-supported (boolean) = true
+        compression-supported (keyword) = none
+        copies-default (integer) = 1
+        copies-supported (rangeOfInteger) = 1-99
+        document-format-default (mimeMediaType) = application/octet-stream
+        document-format-supported (1setOf mimeMediaType) = application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf
+        generated-natural-language-supported (naturalLanguage) = zh-cn
+        jpeg-features-supported (keyword) = none
+        jpeg-k-octets-supported (rangeOfInteger) = 0-51200
+        jpeg-x-dimension-supported (rangeOfInteger) = 0-15000
+        jpeg-y-dimension-supported (rangeOfInteger) = 1-15000
+        media-default (keyword) = iso_a4_210x297mm
+        media-supported (1setOf keyword) = custom_min_76.2x127mm,custom_max_216x355.6mm,iso_a4_210x297mm,iso_a5_148x210mm,jis_b5_182x257mm,om_juuro-ku-kai_198x275mm,iso_dl_110x220mm,iso_c5_162x229mm,na_letter_8.5x11in,na_legal_8.5x14in,na_invoice_5.5x8.5in,na_executive_7.25x10.5in,na_foolscap_8.5x13in,om_officio_215.9x317.5mm,na_number-10_4.125x9.5in,na_monarch_3.875x7.5in,na_govt-letter_8x10in,na_govt-legal_8x13in,om_indian-legal_215x345mm,om_a-foolscap_205.7x337.8mm,na_oficio_8.5x13.4in,om_f4a_215.9x342.9mm,na_index-3x5_3x5in
+        media-bottom-margin-supported (integer) = 500
+        media-left-margin-supported (integer) = 500
+        media-right-margin-supported (integer) = 500
+        media-top-margin-supported (integer) = 500
+        multiple-document-jobs-supported (boolean) = false
+        natural-language-configured (naturalLanguage) = zh-cn
+        orientation-requested-default (enum) = portrait
+        orientation-requested-supported (1setOf enum) = portrait,landscape,reverse-landscape,reverse-portrait,none
+        pdl-override-supported (keyword) = attempted
+        printer-device-id (textWithoutLanguage) = MFG:Canon;MDL:MF746C PS3;CLS:PRINTER;DES:Canon MF746C PS3;CID:CA_PS3_COLOR_OIP;CMD:LIPSLX,CPCA;PESP:V1;
+        printer-icons (1setOf uri) = http://Canoncf9d6c.local:80/en/media/dev_icon_128x128.png,http://Canoncf9d6c.local:80/en/media/dev_icon_512x512.png
+        printer-is-accepting-jobs (boolean) = true
+        print-quality-default (enum) = normal
+        print-quality-supported (1setOf enum) = draft,normal
+        printer-resolution-default (resolution) = 300dpi
+        printer-resolution-supported (resolution) = 300dpi
+        printer-up-time (integer) = 5871
+        printer-uuid (uri) = urn:uuid:6d4ff0ce-6b11-11d8-8020-f4a997cf9d6c
+        queued-job-count (integer) = 0
+        urf-supported (1setOf keyword) = ADOBERGB24,CP255,DM1,PQ4,RS300,SRGB24,W8-16,FN3,IS1-4,OB10-40,V1.4
+        pdf-versions-supported (keyword) = iso-32000-1_2008
+        printer-dns-sd-name (nameWithoutLanguage) = Canon MF745C/746
+        printer-firmware-name (nameWithoutLanguage) = Main Controller
+        printer-firmware-string-version (textWithoutLanguage) = 04.02
+        printer-firmware-version (octetString) = 0402\000\000\000\000\000\000\000\000\000\000\000\000
+        media-col-supported (1setOf keyword) = media-size,media-bottom-margin,media-left-margin,media-right-margin,media-top-margin,media-type,media-source,media-source-properties,media-auto-dimension
+        media-size-supported (1setOf collection) = {x-dimension=21000 y-dimension=29700},{x-dimension=14800 y-dimension=21000},{x-dimension=18200 y-dimension=25700},{x-dimension=19800 y-dimension=27500},{x-dimension=11000 y-dimension=22000},{x-dimension=16200 y-dimension=22900},{x-dimension=21590 y-dimension=27940},{x-dimension=21590 y-dimension=35560},{x-dimension=13970 y-dimension=21590},{x-dimension=18415 y-dimension=26670},{x-dimension=21590 y-dimension=33020},{x-dimension=21590 y-dimension=31750},{x-dimension=10477 y-dimension=24130},{x-dimension=9842 y-dimension=19050},{x-dimension=20320 y-dimension=25400},{x-dimension=20320 y-dimension=33020},{x-dimension=21500 y-dimension=34500},{x-dimension=20570 y-dimension=33780},{x-dimension=21590 y-dimension=34036},{x-dimension=21590 y-dimension=34290},{x-dimension=7620 y-dimension=12700},{x-dimension=7620-21600 y-dimension=12700-35560}
+        job-creation-attributes-supported (1setOf keyword) = copies,finishings,media,orientation-requested,output-bin,print-quality,printer-resolution,sides,media-col,output-mode,print-color-mode,ipp-attribute-fidelity,job-name,multiple-document-handling,page-ranges
+        media-col-default (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        print-color-mode-default (keyword) = auto
+        print-color-mode-supported (1setOf keyword) = auto,color,monochrome,auto-monochrome
+        printer-geo-location (uri) = geo:0.000000,0.000000
+        page-ranges-supported (boolean) = true
+        multiple-operation-time-out (integer) = 60
+        print-scaling-default (keyword) = auto
+        print-scaling-supported (1setOf keyword) = auto,auto-fit,fill,fit,none
+        print-content-optimize-default (keyword) = auto
+        print-content-optimize-supported (keyword) = auto
+        multiple-document-handling-default (keyword) = separate-documents-collated-copies
+        multiple-document-handling-supported (1setOf keyword) = separate-documents-collated-copies,separate-documents-uncollated-copies
+        multiple-operation-time-out-action (keyword) = abort-job
+        printer-config-change-date-time (dateTime) = 2001-05-16T09:27:23+0800
+        printer-state-change-date-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-state-change-time (integer) = 989982314
+        document-format-preferred (mimeMediaType) = application/pdf
+        printer-current-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-strings-languages-supported (naturalLanguage) = en
+        printer-strings-uri (no-value) = no-value
+        finishings-default (enum) = none
+        finishings-supported (enum) = none
+        identify-actions-default (keyword) = flash
+        identify-actions-supported (1setOf keyword) = flash,sound
+        media-col-ready (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        media-ready (keyword) = iso_a4_210x297mm
+        output-bin-default (keyword) = face-down
+        output-bin-supported (keyword) = face-down
+        pages-per-minute (integer) = 27
+        pages-per-minute-color (integer) = 27
+        printer-input-tray (1setOf octetString) = type=other;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=auto;,type=sheetFeedAutoNonRemovableTray;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=Stack\ Bypass;,type=sheetFeedAutoRemovableTray;mediafeed=29700;mediaxfeed=21000;maxcapacity=250;level=250;status=0;name=Drawer1;
+        printer-output-tray (octetString) = type=unRemovableBin;maxcapacity=150;remaining=-2;status=5;name=Tray1;stackingorder=firstToLast;pagedelivery=faceDown;
+        printer-supply-info-uri (uri) = http://Canoncf9d6c.local:80/airprint.html
+        sides-default (keyword) = one-sided
+        sides-supported (1setOf keyword) = one-sided,two-sided-long-edge,two-sided-short-edge
+        number-up-default (integer) = 1
+        number-up-supported (1setOf integer) = 1,2,4,6,8,9,16
+        presentation-direction-number-up-default (keyword) = toright-tobottom
+        presentation-direction-number-up-supported (1setOf keyword) = toright-tobottom,toleft-tobottom
+        landscape-orientation-requested-preferred (enum) = 4
+        marker-colors (1setOf nameWithoutLanguage) = #000000,#00FFFF,#FF00FF,#FFFF00
+        marker-high-levels (1setOf integer) = 100,100,100,100
+        marker-levels (1setOf integer) = 88,90,90,88
+        marker-low-levels (1setOf integer) = 7,7,7,7
+        marker-names (1setOf nameWithoutLanguage) = Canon Cartridge 055 Black Toner,Canon Cartridge 055 Cyan Toner,Canon Cartridge 055 Magenta To,Canon Cartridge 055 Yellow Ton
+        marker-types (1setOf keyword) = toner,toner,toner,toner
+        media-source-supported (1setOf keyword) = auto,by-pass-tray,tray-1
+        media-type-supported (1setOf keyword) = stationery,stationery-lightweight,stationery-heavyweight,envelope,labels
+        output-mode-default (keyword) = auto
+        output-mode-supported (1setOf keyword) = auto,monochrome,auto-monochrome,color
+        pdf-k-octets-supported (rangeOfInteger) = 0-256000
+        printer-kind (1setOf keyword) = document,envelope,postcard
+        finishings-col-database (collection) = {finishing-template=none}
+        finishings-col-default (collection) = {finishing-template=none}
+        finishings-col-ready (collection) = {finishing-template=none}
+        finishings-col-supported (keyword) = finishing-template
+        finishings-ready (enum) = none
+        finishing-template-supported (keyword) = none
+        job-pages-per-set-supported (boolean) = true
+        overrides-supported (1setOf keyword) = media,media-col,document-numbers,pages
+        pwg-raster-document-sheet-back (keyword) = normal
+        pwg-raster-document-resolution-supported (resolution) = 300dpi
+        pwg-raster-document-type-supported (1setOf keyword) = srgb_8,sgray_8,rgb_8
+        mopria-certified (textWithoutLanguage) = 1.3
+        print_wfds (nameWithoutLanguage) = T
+        NOT EXPECTED: charset-configured
+        NOT EXPECTED: charset-supported
+        NOT EXPECTED: color-supported
+        NOT EXPECTED: compression-supported
+        NOT EXPECTED: document-format-default
+        NOT EXPECTED: document-format-supported
+        NOT EXPECTED: generated-natural-language-supported
+        NOT EXPECTED: ipp-versions-supported
+        NOT EXPECTED: multiple-document-jobs-supported
+        NOT EXPECTED: multiple-operation-time-out
+        NOT EXPECTED: natural-language-configured
+        NOT EXPECTED: operations-supported
+        NOT EXPECTED: pdl-override-supported
+        NOT EXPECTED: printer-info
+        NOT EXPECTED: printer-location
+        NOT EXPECTED: printer-make-and-model
+        NOT EXPECTED: printer-name
+        NOT EXPECTED: pages-per-minute-color
+        NOT EXPECTED: pages-per-minute
+        NOT EXPECTED: printer-current-time
+        NOT EXPECTED: printer-is-accepting-jobs
+        NOT EXPECTED: printer-more-info
+        NOT EXPECTED: printer-state
+        NOT EXPECTED: printer-state-reasons
+        NOT EXPECTED: printer-up-time
+        NOT EXPECTED: printer-uri-supported
+        NOT EXPECTED: queued-job-count
+        NOT EXPECTED: uri-authentication-supported
+        NOT EXPECTED: uri-security-supported
+        NOT EXPECTED: copies-default
+        NOT EXPECTED: copies-supported
+        NOT EXPECTED: finishings-default
+        NOT EXPECTED: finishings-supported
+        NOT EXPECTED: media-default
+        NOT EXPECTED: media-ready
+        NOT EXPECTED: media-supported
+        NOT EXPECTED: multiple-document-handling-default
+        NOT EXPECTED: multiple-document-handling-supported
+        NOT EXPECTED: number-up-default
+        NOT EXPECTED: number-up-supported
+        NOT EXPECTED: number-up-supported
+        NOT EXPECTED: orientation-requested-default
+        NOT EXPECTED: orientation-requested-supported
+        NOT EXPECTED: print-quality-default
+        NOT EXPECTED: print-quality-supported
+        NOT EXPECTED: printer-resolution-default
+        NOT EXPECTED: printer-resolution-supported
+        NOT EXPECTED: sides-default
+        NOT EXPECTED: sides-supported
+    Get-Printer-Attributes:
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = en
+        printer-uri (uri) = ipp://Canoncf9d6c.local:631/ipp/print
+        requested-attributes (keyword) = all
+    Get-Printer-Attributes (requested-attributes='media-col-database')   [FAIL]
+        RECEIVED: 9414 bytes in response
+        status-code = successful-ok (successful-ok)
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = zh-cn
+        printer-uri-supported (1setOf uri) = ipp://Canoncf9d6c.local:631/ipp/print,ipp://Canoncf9d6c.local:631/ipp
+        uri-security-supported (1setOf keyword) = none,none
+        uri-authentication-supported (1setOf keyword) = none,none
+        printer-name (nameWithoutLanguage) = MF745C/746C
+        printer-location (textWithoutLanguage) = dev
+        printer-info (textWithoutLanguage) = http://www.canon.com
+        printer-more-info (uri) = http://Canoncf9d6c.local:80/airprint.html
+        printer-make-and-model (textWithoutLanguage) = CNMF745C/746C
+        printer-state (enum) = idle
+        printer-state-reasons (keyword) = none
+        ipp-versions-supported (1setOf keyword) = 2.0,1.1,1.0
+        ipp-features-supported (keyword) = airprint-1.8
+        operations-supported (1setOf enum) = Print-Job,Validate-Job,Create-Job,Send-Document,Cancel-Job,Get-Job-Attributes,Get-Jobs,Get-Printer-Attributes,Identify-Printer
+        charset-configured (charset) = utf-8
+        charset-supported (charset) = utf-8
+        color-supported (boolean) = true
+        compression-supported (keyword) = none
+        copies-default (integer) = 1
+        copies-supported (rangeOfInteger) = 1-99
+        document-format-default (mimeMediaType) = application/octet-stream
+        document-format-supported (1setOf mimeMediaType) = application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf
+        generated-natural-language-supported (naturalLanguage) = zh-cn
+        jpeg-features-supported (keyword) = none
+        jpeg-k-octets-supported (rangeOfInteger) = 0-51200
+        jpeg-x-dimension-supported (rangeOfInteger) = 0-15000
+        jpeg-y-dimension-supported (rangeOfInteger) = 1-15000
+        media-default (keyword) = iso_a4_210x297mm
+        media-supported (1setOf keyword) = custom_min_76.2x127mm,custom_max_216x355.6mm,iso_a4_210x297mm,iso_a5_148x210mm,jis_b5_182x257mm,om_juuro-ku-kai_198x275mm,iso_dl_110x220mm,iso_c5_162x229mm,na_letter_8.5x11in,na_legal_8.5x14in,na_invoice_5.5x8.5in,na_executive_7.25x10.5in,na_foolscap_8.5x13in,om_officio_215.9x317.5mm,na_number-10_4.125x9.5in,na_monarch_3.875x7.5in,na_govt-letter_8x10in,na_govt-legal_8x13in,om_indian-legal_215x345mm,om_a-foolscap_205.7x337.8mm,na_oficio_8.5x13.4in,om_f4a_215.9x342.9mm,na_index-3x5_3x5in
+        media-bottom-margin-supported (integer) = 500
+        media-left-margin-supported (integer) = 500
+        media-right-margin-supported (integer) = 500
+        media-top-margin-supported (integer) = 500
+        multiple-document-jobs-supported (boolean) = false
+        natural-language-configured (naturalLanguage) = zh-cn
+        orientation-requested-default (enum) = portrait
+        orientation-requested-supported (1setOf enum) = portrait,landscape,reverse-landscape,reverse-portrait,none
+        pdl-override-supported (keyword) = attempted
+        printer-device-id (textWithoutLanguage) = MFG:Canon;MDL:MF746C PS3;CLS:PRINTER;DES:Canon MF746C PS3;CID:CA_PS3_COLOR_OIP;CMD:LIPSLX,CPCA;PESP:V1;
+        printer-icons (1setOf uri) = http://Canoncf9d6c.local:80/en/media/dev_icon_128x128.png,http://Canoncf9d6c.local:80/en/media/dev_icon_512x512.png
+        printer-is-accepting-jobs (boolean) = true
+        print-quality-default (enum) = normal
+        print-quality-supported (1setOf enum) = draft,normal
+        printer-resolution-default (resolution) = 300dpi
+        printer-resolution-supported (resolution) = 300dpi
+        printer-up-time (integer) = 5871
+        printer-uuid (uri) = urn:uuid:6d4ff0ce-6b11-11d8-8020-f4a997cf9d6c
+        queued-job-count (integer) = 0
+        urf-supported (1setOf keyword) = ADOBERGB24,CP255,DM1,PQ4,RS300,SRGB24,W8-16,FN3,IS1-4,OB10-40,V1.4
+        pdf-versions-supported (keyword) = iso-32000-1_2008
+        printer-dns-sd-name (nameWithoutLanguage) = Canon MF745C/746
+        printer-firmware-name (nameWithoutLanguage) = Main Controller
+        printer-firmware-string-version (textWithoutLanguage) = 04.02
+        printer-firmware-version (octetString) = 0402\000\000\000\000\000\000\000\000\000\000\000\000
+        media-col-supported (1setOf keyword) = media-size,media-bottom-margin,media-left-margin,media-right-margin,media-top-margin,media-type,media-source,media-source-properties,media-auto-dimension
+        media-size-supported (1setOf collection) = {x-dimension=21000 y-dimension=29700},{x-dimension=14800 y-dimension=21000},{x-dimension=18200 y-dimension=25700},{x-dimension=19800 y-dimension=27500},{x-dimension=11000 y-dimension=22000},{x-dimension=16200 y-dimension=22900},{x-dimension=21590 y-dimension=27940},{x-dimension=21590 y-dimension=35560},{x-dimension=13970 y-dimension=21590},{x-dimension=18415 y-dimension=26670},{x-dimension=21590 y-dimension=33020},{x-dimension=21590 y-dimension=31750},{x-dimension=10477 y-dimension=24130},{x-dimension=9842 y-dimension=19050},{x-dimension=20320 y-dimension=25400},{x-dimension=20320 y-dimension=33020},{x-dimension=21500 y-dimension=34500},{x-dimension=20570 y-dimension=33780},{x-dimension=21590 y-dimension=34036},{x-dimension=21590 y-dimension=34290},{x-dimension=7620 y-dimension=12700},{x-dimension=7620-21600 y-dimension=12700-35560}
+        job-creation-attributes-supported (1setOf keyword) = copies,finishings,media,orientation-requested,output-bin,print-quality,printer-resolution,sides,media-col,output-mode,print-color-mode,ipp-attribute-fidelity,job-name,multiple-document-handling,page-ranges
+        media-col-default (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        print-color-mode-default (keyword) = auto
+        print-color-mode-supported (1setOf keyword) = auto,color,monochrome,auto-monochrome
+        printer-geo-location (uri) = geo:0.000000,0.000000
+        page-ranges-supported (boolean) = true
+        multiple-operation-time-out (integer) = 60
+        print-scaling-default (keyword) = auto
+        print-scaling-supported (1setOf keyword) = auto,auto-fit,fill,fit,none
+        print-content-optimize-default (keyword) = auto
+        print-content-optimize-supported (keyword) = auto
+        multiple-document-handling-default (keyword) = separate-documents-collated-copies
+        multiple-document-handling-supported (1setOf keyword) = separate-documents-collated-copies,separate-documents-uncollated-copies
+        multiple-operation-time-out-action (keyword) = abort-job
+        printer-config-change-date-time (dateTime) = 2001-05-16T09:27:23+0800
+        printer-state-change-date-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-state-change-time (integer) = 989982314
+        document-format-preferred (mimeMediaType) = application/pdf
+        printer-current-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-strings-languages-supported (naturalLanguage) = en
+        printer-strings-uri (no-value) = no-value
+        finishings-default (enum) = none
+        finishings-supported (enum) = none
+        identify-actions-default (keyword) = flash
+        identify-actions-supported (1setOf keyword) = flash,sound
+        media-col-ready (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        media-ready (keyword) = iso_a4_210x297mm
+        output-bin-default (keyword) = face-down
+        output-bin-supported (keyword) = face-down
+        pages-per-minute (integer) = 27
+        pages-per-minute-color (integer) = 27
+        printer-input-tray (1setOf octetString) = type=other;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=auto;,type=sheetFeedAutoNonRemovableTray;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=Stack\ Bypass;,type=sheetFeedAutoRemovableTray;mediafeed=29700;mediaxfeed=21000;maxcapacity=250;level=250;status=0;name=Drawer1;
+        printer-output-tray (octetString) = type=unRemovableBin;maxcapacity=150;remaining=-2;status=5;name=Tray1;stackingorder=firstToLast;pagedelivery=faceDown;
+        printer-supply-info-uri (uri) = http://Canoncf9d6c.local:80/airprint.html
+        sides-default (keyword) = one-sided
+        sides-supported (1setOf keyword) = one-sided,two-sided-long-edge,two-sided-short-edge
+        number-up-default (integer) = 1
+        number-up-supported (1setOf integer) = 1,2,4,6,8,9,16
+        presentation-direction-number-up-default (keyword) = toright-tobottom
+        presentation-direction-number-up-supported (1setOf keyword) = toright-tobottom,toleft-tobottom
+        landscape-orientation-requested-preferred (enum) = 4
+        marker-colors (1setOf nameWithoutLanguage) = #000000,#00FFFF,#FF00FF,#FFFF00
+        marker-high-levels (1setOf integer) = 100,100,100,100
+        marker-levels (1setOf integer) = 88,90,90,88
+        marker-low-levels (1setOf integer) = 7,7,7,7
+        marker-names (1setOf nameWithoutLanguage) = Canon Cartridge 055 Black Toner,Canon Cartridge 055 Cyan Toner,Canon Cartridge 055 Magenta To,Canon Cartridge 055 Yellow Ton
+        marker-types (1setOf keyword) = toner,toner,toner,toner
+        media-source-supported (1setOf keyword) = auto,by-pass-tray,tray-1
+        media-type-supported (1setOf keyword) = stationery,stationery-lightweight,stationery-heavyweight,envelope,labels
+        output-mode-default (keyword) = auto
+        output-mode-supported (1setOf keyword) = auto,monochrome,auto-monochrome,color
+        pdf-k-octets-supported (rangeOfInteger) = 0-256000
+        printer-kind (1setOf keyword) = document,envelope,postcard
+        finishings-col-database (collection) = {finishing-template=none}
+        finishings-col-default (collection) = {finishing-template=none}
+        finishings-col-ready (collection) = {finishing-template=none}
+        finishings-col-supported (keyword) = finishing-template
+        finishings-ready (enum) = none
+        finishing-template-supported (keyword) = none
+        job-pages-per-set-supported (boolean) = true
+        overrides-supported (1setOf keyword) = media,media-col,document-numbers,pages
+        pwg-raster-document-sheet-back (keyword) = normal
+        pwg-raster-document-resolution-supported (resolution) = 300dpi
+        pwg-raster-document-type-supported (1setOf keyword) = srgb_8,sgray_8,rgb_8
+        mopria-certified (textWithoutLanguage) = 1.3
+        print_wfds (nameWithoutLanguage) = T
+        EXPECTED: media-col-database
+        NOT EXPECTED: charset-configured
+        NOT EXPECTED: charset-supported
+        NOT EXPECTED: color-supported
+        NOT EXPECTED: compression-supported
+        NOT EXPECTED: document-format-default
+        NOT EXPECTED: document-format-supported
+        NOT EXPECTED: generated-natural-language-supported
+        NOT EXPECTED: ipp-versions-supported
+        NOT EXPECTED: multiple-document-jobs-supported
+        NOT EXPECTED: multiple-operation-time-out
+        NOT EXPECTED: natural-language-configured
+        NOT EXPECTED: operations-supported
+        NOT EXPECTED: pdl-override-supported
+        NOT EXPECTED: printer-info
+        NOT EXPECTED: printer-location
+        NOT EXPECTED: printer-make-and-model
+        NOT EXPECTED: printer-name
+        NOT EXPECTED: pages-per-minute-color
+        NOT EXPECTED: pages-per-minute
+        NOT EXPECTED: printer-current-time
+        NOT EXPECTED: printer-is-accepting-jobs
+        NOT EXPECTED: printer-more-info
+        NOT EXPECTED: printer-state
+        NOT EXPECTED: printer-state-reasons
+        NOT EXPECTED: printer-up-time
+        NOT EXPECTED: printer-uri-supported
+        NOT EXPECTED: queued-job-count
+        NOT EXPECTED: uri-authentication-supported
+        NOT EXPECTED: uri-security-supported
+        NOT EXPECTED: copies-default
+        NOT EXPECTED: copies-supported
+        NOT EXPECTED: finishings-default
+        NOT EXPECTED: finishings-supported
+        NOT EXPECTED: media-default
+        NOT EXPECTED: media-ready
+        NOT EXPECTED: media-supported
+        NOT EXPECTED: multiple-document-handling-default
+        NOT EXPECTED: multiple-document-handling-supported
+        NOT EXPECTED: number-up-default
+        NOT EXPECTED: number-up-supported
+        NOT EXPECTED: number-up-supported
+        NOT EXPECTED: orientation-requested-default
+        NOT EXPECTED: orientation-requested-supported
+        NOT EXPECTED: print-quality-default
+        NOT EXPECTED: print-quality-supported
+        NOT EXPECTED: printer-resolution-default
+        NOT EXPECTED: printer-resolution-supported
+        NOT EXPECTED: sides-default
+        NOT EXPECTED: sides-supported
+    Get-Printer-Attributes:
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = en
+        printer-uri (uri) = ipp://Canoncf9d6c.local:631/ipp/print
+        requested-attributes (keyword) = printer-description
+    Get-Printer-Attributes (requested-attributes='printer-description')  [FAIL]
+        RECEIVED: 9414 bytes in response
+        status-code = successful-ok (successful-ok)
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = zh-cn
+        printer-uri-supported (1setOf uri) = ipp://Canoncf9d6c.local:631/ipp/print,ipp://Canoncf9d6c.local:631/ipp
+        uri-security-supported (1setOf keyword) = none,none
+        uri-authentication-supported (1setOf keyword) = none,none
+        printer-name (nameWithoutLanguage) = MF745C/746C
+        printer-location (textWithoutLanguage) = dev
+        printer-info (textWithoutLanguage) = http://www.canon.com
+        printer-more-info (uri) = http://Canoncf9d6c.local:80/airprint.html
+        printer-make-and-model (textWithoutLanguage) = CNMF745C/746C
+        printer-state (enum) = idle
+        printer-state-reasons (keyword) = none
+        ipp-versions-supported (1setOf keyword) = 2.0,1.1,1.0
+        ipp-features-supported (keyword) = airprint-1.8
+        operations-supported (1setOf enum) = Print-Job,Validate-Job,Create-Job,Send-Document,Cancel-Job,Get-Job-Attributes,Get-Jobs,Get-Printer-Attributes,Identify-Printer
+        charset-configured (charset) = utf-8
+        charset-supported (charset) = utf-8
+        color-supported (boolean) = true
+        compression-supported (keyword) = none
+        copies-default (integer) = 1
+        copies-supported (rangeOfInteger) = 1-99
+        document-format-default (mimeMediaType) = application/octet-stream
+        document-format-supported (1setOf mimeMediaType) = application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf
+        generated-natural-language-supported (naturalLanguage) = zh-cn
+        jpeg-features-supported (keyword) = none
+        jpeg-k-octets-supported (rangeOfInteger) = 0-51200
+        jpeg-x-dimension-supported (rangeOfInteger) = 0-15000
+        jpeg-y-dimension-supported (rangeOfInteger) = 1-15000
+        media-default (keyword) = iso_a4_210x297mm
+        media-supported (1setOf keyword) = custom_min_76.2x127mm,custom_max_216x355.6mm,iso_a4_210x297mm,iso_a5_148x210mm,jis_b5_182x257mm,om_juuro-ku-kai_198x275mm,iso_dl_110x220mm,iso_c5_162x229mm,na_letter_8.5x11in,na_legal_8.5x14in,na_invoice_5.5x8.5in,na_executive_7.25x10.5in,na_foolscap_8.5x13in,om_officio_215.9x317.5mm,na_number-10_4.125x9.5in,na_monarch_3.875x7.5in,na_govt-letter_8x10in,na_govt-legal_8x13in,om_indian-legal_215x345mm,om_a-foolscap_205.7x337.8mm,na_oficio_8.5x13.4in,om_f4a_215.9x342.9mm,na_index-3x5_3x5in
+        media-bottom-margin-supported (integer) = 500
+        media-left-margin-supported (integer) = 500
+        media-right-margin-supported (integer) = 500
+        media-top-margin-supported (integer) = 500
+        multiple-document-jobs-supported (boolean) = false
+        natural-language-configured (naturalLanguage) = zh-cn
+        orientation-requested-default (enum) = portrait
+        orientation-requested-supported (1setOf enum) = portrait,landscape,reverse-landscape,reverse-portrait,none
+        pdl-override-supported (keyword) = attempted
+        printer-device-id (textWithoutLanguage) = MFG:Canon;MDL:MF746C PS3;CLS:PRINTER;DES:Canon MF746C PS3;CID:CA_PS3_COLOR_OIP;CMD:LIPSLX,CPCA;PESP:V1;
+        printer-icons (1setOf uri) = http://Canoncf9d6c.local:80/en/media/dev_icon_128x128.png,http://Canoncf9d6c.local:80/en/media/dev_icon_512x512.png
+        printer-is-accepting-jobs (boolean) = true
+        print-quality-default (enum) = normal
+        print-quality-supported (1setOf enum) = draft,normal
+        printer-resolution-default (resolution) = 300dpi
+        printer-resolution-supported (resolution) = 300dpi
+        printer-up-time (integer) = 5871
+        printer-uuid (uri) = urn:uuid:6d4ff0ce-6b11-11d8-8020-f4a997cf9d6c
+        queued-job-count (integer) = 0
+        urf-supported (1setOf keyword) = ADOBERGB24,CP255,DM1,PQ4,RS300,SRGB24,W8-16,FN3,IS1-4,OB10-40,V1.4
+        pdf-versions-supported (keyword) = iso-32000-1_2008
+        printer-dns-sd-name (nameWithoutLanguage) = Canon MF745C/746
+        printer-firmware-name (nameWithoutLanguage) = Main Controller
+        printer-firmware-string-version (textWithoutLanguage) = 04.02
+        printer-firmware-version (octetString) = 0402\000\000\000\000\000\000\000\000\000\000\000\000
+        media-col-supported (1setOf keyword) = media-size,media-bottom-margin,media-left-margin,media-right-margin,media-top-margin,media-type,media-source,media-source-properties,media-auto-dimension
+        media-size-supported (1setOf collection) = {x-dimension=21000 y-dimension=29700},{x-dimension=14800 y-dimension=21000},{x-dimension=18200 y-dimension=25700},{x-dimension=19800 y-dimension=27500},{x-dimension=11000 y-dimension=22000},{x-dimension=16200 y-dimension=22900},{x-dimension=21590 y-dimension=27940},{x-dimension=21590 y-dimension=35560},{x-dimension=13970 y-dimension=21590},{x-dimension=18415 y-dimension=26670},{x-dimension=21590 y-dimension=33020},{x-dimension=21590 y-dimension=31750},{x-dimension=10477 y-dimension=24130},{x-dimension=9842 y-dimension=19050},{x-dimension=20320 y-dimension=25400},{x-dimension=20320 y-dimension=33020},{x-dimension=21500 y-dimension=34500},{x-dimension=20570 y-dimension=33780},{x-dimension=21590 y-dimension=34036},{x-dimension=21590 y-dimension=34290},{x-dimension=7620 y-dimension=12700},{x-dimension=7620-21600 y-dimension=12700-35560}
+        job-creation-attributes-supported (1setOf keyword) = copies,finishings,media,orientation-requested,output-bin,print-quality,printer-resolution,sides,media-col,output-mode,print-color-mode,ipp-attribute-fidelity,job-name,multiple-document-handling,page-ranges
+        media-col-default (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        print-color-mode-default (keyword) = auto
+        print-color-mode-supported (1setOf keyword) = auto,color,monochrome,auto-monochrome
+        printer-geo-location (uri) = geo:0.000000,0.000000
+        page-ranges-supported (boolean) = true
+        multiple-operation-time-out (integer) = 60
+        print-scaling-default (keyword) = auto
+        print-scaling-supported (1setOf keyword) = auto,auto-fit,fill,fit,none
+        print-content-optimize-default (keyword) = auto
+        print-content-optimize-supported (keyword) = auto
+        multiple-document-handling-default (keyword) = separate-documents-collated-copies
+        multiple-document-handling-supported (1setOf keyword) = separate-documents-collated-copies,separate-documents-uncollated-copies
+        multiple-operation-time-out-action (keyword) = abort-job
+        printer-config-change-date-time (dateTime) = 2001-05-16T09:27:23+0800
+        printer-state-change-date-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-state-change-time (integer) = 989982314
+        document-format-preferred (mimeMediaType) = application/pdf
+        printer-current-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-strings-languages-supported (naturalLanguage) = en
+        printer-strings-uri (no-value) = no-value
+        finishings-default (enum) = none
+        finishings-supported (enum) = none
+        identify-actions-default (keyword) = flash
+        identify-actions-supported (1setOf keyword) = flash,sound
+        media-col-ready (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        media-ready (keyword) = iso_a4_210x297mm
+        output-bin-default (keyword) = face-down
+        output-bin-supported (keyword) = face-down
+        pages-per-minute (integer) = 27
+        pages-per-minute-color (integer) = 27
+        printer-input-tray (1setOf octetString) = type=other;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=auto;,type=sheetFeedAutoNonRemovableTray;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=Stack\ Bypass;,type=sheetFeedAutoRemovableTray;mediafeed=29700;mediaxfeed=21000;maxcapacity=250;level=250;status=0;name=Drawer1;
+        printer-output-tray (octetString) = type=unRemovableBin;maxcapacity=150;remaining=-2;status=5;name=Tray1;stackingorder=firstToLast;pagedelivery=faceDown;
+        printer-supply-info-uri (uri) = http://Canoncf9d6c.local:80/airprint.html
+        sides-default (keyword) = one-sided
+        sides-supported (1setOf keyword) = one-sided,two-sided-long-edge,two-sided-short-edge
+        number-up-default (integer) = 1
+        number-up-supported (1setOf integer) = 1,2,4,6,8,9,16
+        presentation-direction-number-up-default (keyword) = toright-tobottom
+        presentation-direction-number-up-supported (1setOf keyword) = toright-tobottom,toleft-tobottom
+        landscape-orientation-requested-preferred (enum) = 4
+        marker-colors (1setOf nameWithoutLanguage) = #000000,#00FFFF,#FF00FF,#FFFF00
+        marker-high-levels (1setOf integer) = 100,100,100,100
+        marker-levels (1setOf integer) = 88,90,90,88
+        marker-low-levels (1setOf integer) = 7,7,7,7
+        marker-names (1setOf nameWithoutLanguage) = Canon Cartridge 055 Black Toner,Canon Cartridge 055 Cyan Toner,Canon Cartridge 055 Magenta To,Canon Cartridge 055 Yellow Ton
+        marker-types (1setOf keyword) = toner,toner,toner,toner
+        media-source-supported (1setOf keyword) = auto,by-pass-tray,tray-1
+        media-type-supported (1setOf keyword) = stationery,stationery-lightweight,stationery-heavyweight,envelope,labels
+        output-mode-default (keyword) = auto
+        output-mode-supported (1setOf keyword) = auto,monochrome,auto-monochrome,color
+        pdf-k-octets-supported (rangeOfInteger) = 0-256000
+        printer-kind (1setOf keyword) = document,envelope,postcard
+        finishings-col-database (collection) = {finishing-template=none}
+        finishings-col-default (collection) = {finishing-template=none}
+        finishings-col-ready (collection) = {finishing-template=none}
+        finishings-col-supported (keyword) = finishing-template
+        finishings-ready (enum) = none
+        finishing-template-supported (keyword) = none
+        job-pages-per-set-supported (boolean) = true
+        overrides-supported (1setOf keyword) = media,media-col,document-numbers,pages
+        pwg-raster-document-sheet-back (keyword) = normal
+        pwg-raster-document-resolution-supported (resolution) = 300dpi
+        pwg-raster-document-type-supported (1setOf keyword) = srgb_8,sgray_8,rgb_8
+        mopria-certified (textWithoutLanguage) = 1.3
+        print_wfds (nameWithoutLanguage) = T
+        NOT EXPECTED: copies-default
+        NOT EXPECTED: copies-supported
+        NOT EXPECTED: finishings-default
+        NOT EXPECTED: finishings-supported
+        NOT EXPECTED: media-default
+        NOT EXPECTED: media-ready
+        NOT EXPECTED: media-supported
+        NOT EXPECTED: multiple-document-handling-default
+        NOT EXPECTED: multiple-document-handling-supported
+        NOT EXPECTED: number-up-default
+        NOT EXPECTED: number-up-supported
+        NOT EXPECTED: number-up-supported
+        NOT EXPECTED: orientation-requested-default
+        NOT EXPECTED: orientation-requested-supported
+        NOT EXPECTED: print-quality-default
+        NOT EXPECTED: print-quality-supported
+        NOT EXPECTED: printer-resolution-default
+        NOT EXPECTED: printer-resolution-supported
+        NOT EXPECTED: sides-default
+        NOT EXPECTED: sides-supported
+    Get-Printer-Attributes:
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = en
+        printer-uri (uri) = ipp://Canoncf9d6c.local:631/ipp/print
+        requested-attributes (keyword) = job-template
+    Get-Printer-Attributes (requested-attributes='job-template')         [FAIL]
+        RECEIVED: 9414 bytes in response
+        status-code = successful-ok (successful-ok)
+        attributes-charset (charset) = utf-8
+        attributes-natural-language (naturalLanguage) = zh-cn
+        printer-uri-supported (1setOf uri) = ipp://Canoncf9d6c.local:631/ipp/print,ipp://Canoncf9d6c.local:631/ipp
+        uri-security-supported (1setOf keyword) = none,none
+        uri-authentication-supported (1setOf keyword) = none,none
+        printer-name (nameWithoutLanguage) = MF745C/746C
+        printer-location (textWithoutLanguage) = dev
+        printer-info (textWithoutLanguage) = http://www.canon.com
+        printer-more-info (uri) = http://Canoncf9d6c.local:80/airprint.html
+        printer-make-and-model (textWithoutLanguage) = CNMF745C/746C
+        printer-state (enum) = idle
+        printer-state-reasons (keyword) = none
+        ipp-versions-supported (1setOf keyword) = 2.0,1.1,1.0
+        ipp-features-supported (keyword) = airprint-1.8
+        operations-supported (1setOf enum) = Print-Job,Validate-Job,Create-Job,Send-Document,Cancel-Job,Get-Job-Attributes,Get-Jobs,Get-Printer-Attributes,Identify-Printer
+        charset-configured (charset) = utf-8
+        charset-supported (charset) = utf-8
+        color-supported (boolean) = true
+        compression-supported (keyword) = none
+        copies-default (integer) = 1
+        copies-supported (rangeOfInteger) = 1-99
+        document-format-default (mimeMediaType) = application/octet-stream
+        document-format-supported (1setOf mimeMediaType) = application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf
+        generated-natural-language-supported (naturalLanguage) = zh-cn
+        jpeg-features-supported (keyword) = none
+        jpeg-k-octets-supported (rangeOfInteger) = 0-51200
+        jpeg-x-dimension-supported (rangeOfInteger) = 0-15000
+        jpeg-y-dimension-supported (rangeOfInteger) = 1-15000
+        media-default (keyword) = iso_a4_210x297mm
+        media-supported (1setOf keyword) = custom_min_76.2x127mm,custom_max_216x355.6mm,iso_a4_210x297mm,iso_a5_148x210mm,jis_b5_182x257mm,om_juuro-ku-kai_198x275mm,iso_dl_110x220mm,iso_c5_162x229mm,na_letter_8.5x11in,na_legal_8.5x14in,na_invoice_5.5x8.5in,na_executive_7.25x10.5in,na_foolscap_8.5x13in,om_officio_215.9x317.5mm,na_number-10_4.125x9.5in,na_monarch_3.875x7.5in,na_govt-letter_8x10in,na_govt-legal_8x13in,om_indian-legal_215x345mm,om_a-foolscap_205.7x337.8mm,na_oficio_8.5x13.4in,om_f4a_215.9x342.9mm,na_index-3x5_3x5in
+        media-bottom-margin-supported (integer) = 500
+        media-left-margin-supported (integer) = 500
+        media-right-margin-supported (integer) = 500
+        media-top-margin-supported (integer) = 500
+        multiple-document-jobs-supported (boolean) = false
+        natural-language-configured (naturalLanguage) = zh-cn
+        orientation-requested-default (enum) = portrait
+        orientation-requested-supported (1setOf enum) = portrait,landscape,reverse-landscape,reverse-portrait,none
+        pdl-override-supported (keyword) = attempted
+        printer-device-id (textWithoutLanguage) = MFG:Canon;MDL:MF746C PS3;CLS:PRINTER;DES:Canon MF746C PS3;CID:CA_PS3_COLOR_OIP;CMD:LIPSLX,CPCA;PESP:V1;
+        printer-icons (1setOf uri) = http://Canoncf9d6c.local:80/en/media/dev_icon_128x128.png,http://Canoncf9d6c.local:80/en/media/dev_icon_512x512.png
+        printer-is-accepting-jobs (boolean) = true
+        print-quality-default (enum) = normal
+        print-quality-supported (1setOf enum) = draft,normal
+        printer-resolution-default (resolution) = 300dpi
+        printer-resolution-supported (resolution) = 300dpi
+        printer-up-time (integer) = 5871
+        printer-uuid (uri) = urn:uuid:6d4ff0ce-6b11-11d8-8020-f4a997cf9d6c
+        queued-job-count (integer) = 0
+        urf-supported (1setOf keyword) = ADOBERGB24,CP255,DM1,PQ4,RS300,SRGB24,W8-16,FN3,IS1-4,OB10-40,V1.4
+        pdf-versions-supported (keyword) = iso-32000-1_2008
+        printer-dns-sd-name (nameWithoutLanguage) = Canon MF745C/746
+        printer-firmware-name (nameWithoutLanguage) = Main Controller
+        printer-firmware-string-version (textWithoutLanguage) = 04.02
+        printer-firmware-version (octetString) = 0402\000\000\000\000\000\000\000\000\000\000\000\000
+        media-col-supported (1setOf keyword) = media-size,media-bottom-margin,media-left-margin,media-right-margin,media-top-margin,media-type,media-source,media-source-properties,media-auto-dimension
+        media-size-supported (1setOf collection) = {x-dimension=21000 y-dimension=29700},{x-dimension=14800 y-dimension=21000},{x-dimension=18200 y-dimension=25700},{x-dimension=19800 y-dimension=27500},{x-dimension=11000 y-dimension=22000},{x-dimension=16200 y-dimension=22900},{x-dimension=21590 y-dimension=27940},{x-dimension=21590 y-dimension=35560},{x-dimension=13970 y-dimension=21590},{x-dimension=18415 y-dimension=26670},{x-dimension=21590 y-dimension=33020},{x-dimension=21590 y-dimension=31750},{x-dimension=10477 y-dimension=24130},{x-dimension=9842 y-dimension=19050},{x-dimension=20320 y-dimension=25400},{x-dimension=20320 y-dimension=33020},{x-dimension=21500 y-dimension=34500},{x-dimension=20570 y-dimension=33780},{x-dimension=21590 y-dimension=34036},{x-dimension=21590 y-dimension=34290},{x-dimension=7620 y-dimension=12700},{x-dimension=7620-21600 y-dimension=12700-35560}
+        job-creation-attributes-supported (1setOf keyword) = copies,finishings,media,orientation-requested,output-bin,print-quality,printer-resolution,sides,media-col,output-mode,print-color-mode,ipp-attribute-fidelity,job-name,multiple-document-handling,page-ranges
+        media-col-default (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        print-color-mode-default (keyword) = auto
+        print-color-mode-supported (1setOf keyword) = auto,color,monochrome,auto-monochrome
+        printer-geo-location (uri) = geo:0.000000,0.000000
+        page-ranges-supported (boolean) = true
+        multiple-operation-time-out (integer) = 60
+        print-scaling-default (keyword) = auto
+        print-scaling-supported (1setOf keyword) = auto,auto-fit,fill,fit,none
+        print-content-optimize-default (keyword) = auto
+        print-content-optimize-supported (keyword) = auto
+        multiple-document-handling-default (keyword) = separate-documents-collated-copies
+        multiple-document-handling-supported (1setOf keyword) = separate-documents-collated-copies,separate-documents-uncollated-copies
+        multiple-operation-time-out-action (keyword) = abort-job
+        printer-config-change-date-time (dateTime) = 2001-05-16T09:27:23+0800
+        printer-state-change-date-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-state-change-time (integer) = 989982314
+        document-format-preferred (mimeMediaType) = application/pdf
+        printer-current-time (dateTime) = 2001-05-16T11:05:14+0800
+        printer-strings-languages-supported (naturalLanguage) = en
+        printer-strings-uri (no-value) = no-value
+        finishings-default (enum) = none
+        finishings-supported (enum) = none
+        identify-actions-default (keyword) = flash
+        identify-actions-supported (1setOf keyword) = flash,sound
+        media-col-ready (collection) = {media-size={x-dimension=21000 y-dimension=29700} media-bottom-margin=500 media-left-margin=500 media-right-margin=500 media-top-margin=500 media-type=stationery media-source=tray-1 media-source-properties={media-source-feed-direction=short-edge-first media-source-feed-orientation=3} media-auto-dimension=false}
+        media-ready (keyword) = iso_a4_210x297mm
+        output-bin-default (keyword) = face-down
+        output-bin-supported (keyword) = face-down
+        pages-per-minute (integer) = 27
+        pages-per-minute-color (integer) = 27
+        printer-input-tray (1setOf octetString) = type=other;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=auto;,type=sheetFeedAutoNonRemovableTray;mediafeed=0;mediaxfeed=0;maxcapacity=50;level=0;status=3;name=Stack\ Bypass;,type=sheetFeedAutoRemovableTray;mediafeed=29700;mediaxfeed=21000;maxcapacity=250;level=250;status=0;name=Drawer1;
+        printer-output-tray (octetString) = type=unRemovableBin;maxcapacity=150;remaining=-2;status=5;name=Tray1;stackingorder=firstToLast;pagedelivery=faceDown;
+        printer-supply-info-uri (uri) = http://Canoncf9d6c.local:80/airprint.html
+        sides-default (keyword) = one-sided
+        sides-supported (1setOf keyword) = one-sided,two-sided-long-edge,two-sided-short-edge
+        number-up-default (integer) = 1
+        number-up-supported (1setOf integer) = 1,2,4,6,8,9,16
+        presentation-direction-number-up-default (keyword) = toright-tobottom
+        presentation-direction-number-up-supported (1setOf keyword) = toright-tobottom,toleft-tobottom
+        landscape-orientation-requested-preferred (enum) = 4
+        marker-colors (1setOf nameWithoutLanguage) = #000000,#00FFFF,#FF00FF,#FFFF00
+        marker-high-levels (1setOf integer) = 100,100,100,100
+        marker-levels (1setOf integer) = 88,90,90,88
+        marker-low-levels (1setOf integer) = 7,7,7,7
+        marker-names (1setOf nameWithoutLanguage) = Canon Cartridge 055 Black Toner,Canon Cartridge 055 Cyan Toner,Canon Cartridge 055 Magenta To,Canon Cartridge 055 Yellow Ton
+        marker-types (1setOf keyword) = toner,toner,toner,toner
+        media-source-supported (1setOf keyword) = auto,by-pass-tray,tray-1
+        media-type-supported (1setOf keyword) = stationery,stationery-lightweight,stationery-heavyweight,envelope,labels
+        output-mode-default (keyword) = auto
+        output-mode-supported (1setOf keyword) = auto,monochrome,auto-monochrome,color
+        pdf-k-octets-supported (rangeOfInteger) = 0-256000
+        printer-kind (1setOf keyword) = document,envelope,postcard
+        finishings-col-database (collection) = {finishing-template=none}
+        finishings-col-default (collection) = {finishing-template=none}
+        finishings-col-ready (collection) = {finishing-template=none}
+        finishings-col-supported (keyword) = finishing-template
+        finishings-ready (enum) = none
+        finishing-template-supported (keyword) = none
+        job-pages-per-set-supported (boolean) = true
+        overrides-supported (1setOf keyword) = media,media-col,document-numbers,pages
+        pwg-raster-document-sheet-back (keyword) = normal
+        pwg-raster-document-resolution-supported (resolution) = 300dpi
+        pwg-raster-document-type-supported (1setOf keyword) = srgb_8,sgray_8,rgb_8
+        mopria-certified (textWithoutLanguage) = 1.3
+        print_wfds (nameWithoutLanguage) = T
+        NOT EXPECTED: charset-configured
+        NOT EXPECTED: charset-supported
+        NOT EXPECTED: color-supported
+        NOT EXPECTED: compression-supported
+        NOT EXPECTED: document-format-default
+        NOT EXPECTED: document-format-supported
+        NOT EXPECTED: generated-natural-language-supported
+        NOT EXPECTED: ipp-versions-supported
+        NOT EXPECTED: multiple-document-jobs-supported
+        NOT EXPECTED: multiple-operation-time-out
+        NOT EXPECTED: natural-language-configured
+        NOT EXPECTED: operations-supported
+        NOT EXPECTED: pdl-override-supported
+        NOT EXPECTED: printer-info
+        NOT EXPECTED: printer-location
+        NOT EXPECTED: printer-make-and-model
+        NOT EXPECTED: printer-name
+        NOT EXPECTED: pages-per-minute-color
+        NOT EXPECTED: pages-per-minute
+        NOT EXPECTED: printer-current-time
+        NOT EXPECTED: printer-is-accepting-jobs
+        NOT EXPECTED: printer-more-info
+        NOT EXPECTED: printer-state
+        NOT EXPECTED: printer-state-reasons
+        NOT EXPECTED: printer-up-time
+        NOT EXPECTED: printer-uri-supported
+        NOT EXPECTED: queued-job-count
+        NOT EXPECTED: uri-authentication-supported
+        NOT EXPECTED: uri-security-supported
+
+Summary: 7 tests, 3 passed, 4 failed, 0 skipped
+Score: 42%
