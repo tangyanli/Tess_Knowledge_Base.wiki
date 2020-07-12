@@ -1,3 +1,5 @@
+https://www.pwg.org/ipp/ippguide.html
+
 # 打印JOB
 ## sample1
 `$ ipptool -v -t -f ~/swap/TestData/A41L.pdf ipp://Canoncf9d6c.local:631/ipp/print print-job.test `<br>
