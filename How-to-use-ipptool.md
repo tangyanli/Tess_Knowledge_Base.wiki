@@ -1,5 +1,5 @@
-https://www.pwg.org/ipp/ippguide.html
-https://www.pwg.org/ipp/everywhere.html
+https://www.pwg.org/ipp/ippguide.html<br>
+https://www.pwg.org/ipp/everywhere.html<br>
 
 # 打印JOB
 ## sample1
