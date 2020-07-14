@@ -31,18 +31,18 @@ tess@ubuntu:~$ lpinfo -v<br>
 `network ipp://CanonD2C71F.local:631/ipp/print`<br>
 `network ipp://CanonCB21E2.local:631/ipp/print`<br>
 
-针对MF745做了如下测试：
-【DNS設定】-【ホスト名】：Canoncf9d6c <br>
-【mDNS設定】-【mDNS名】：Canon MF745C/746 <br>
+针对MF745做了如下测试：<br>
+**【DNS設定】-【ホスト名】：Canoncf9d6c **<br>
+**【mDNS設定】-【mDNS名】：Canon MF745C/746 **<br>
 
 tess@ubuntu:$ ippfind ! --txt printer-type --and \( --txt-pdl image/pwg-raster --or --txt-pdl image/urf \) -x echo -en '{service_uri}\t{txt_usb_MFG}\t{txt_usb_MDL}\t{txt_product}\t{txt_ty}\t{service_name}\t{txt_pdl}\n' \;<br>
 `ipp://Canoncf9d6c.local:631/ipp/print	Canon	MF745C/746C	(CNMF745C/746C)	Canon MF745C/746C	Canon MF745C/746	application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf`<br>
 tess@ubuntu:~$ ippfind ! --txt printer-type --and \( --txt-pdl image/pwg-raster --or --txt-pdl image/urf \) -x echo -en '{service_scheme}\t{service_name}\t{service_domain}\t{txt_usb_MFG}\t{txt_usb_MDL}\t{txt_product}\t{txt_ty}\t{service_name}\t{txt_pdl}\n' \;<br>
 `=ipp	Canon MF745C/746	local	Canon	MF745C/746C	(CNMF745C/746C)	Canon MF745C/746C	Canon MF745C/746	application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf`<br>
 
-将MF745的设置项目改为如下：
-【DNS設定】-【ホスト名】：Canoncf9d8c <br>
-【mDNS設定】-【mDNS名】：Canon MF745C/746/Tess <br>
+将MF745的设置项目改为如下：<br>
+**【DNS設定】-【ホスト名】：Canoncf9d8c **<br>
+**【mDNS設定】-【mDNS名】：Canon MF745C/746/Tess **<br>
 
 tess@ubuntu:~$ ippfind ! --txt printer-type --and \( --txt-pdl image/pwg-raster --or --txt-pdl image/urf \) -x echo -en '{service_uri}\t{txt_usb_MFG}\t{txt_usb_MDL}\t{txt_product}\t{txt_ty}\t{service_name}\t{txt_pdl}\n' \;<br>
 `ipp://Canoncf9d8c.local:631/ipp/print	Canon	MF745C/746C	(CNMF745C/746C)	Canon MF745C/746C	Canon MF745C/746/Tess	application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf`<br>
