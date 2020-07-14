@@ -122,3 +122,5 @@ tess@u2004g:~/Desktop$ lpinfo -v<br>
 `network ipp://Canon%20iR-ADV%204545%2F4551._ipp._tcp.local/`<br>
 `network ipp://Canon%20iR-ADV%20C5550%2F5560%20(4a%3A7a%3A17)%20(2)._ipp._tcp.local/`<br>
 `network ipp://Canon%20iR-ADV%20C5550%2F5560%20(cb%3A21%3Ae2)._ipp._tcp.local/`<br>
+
+注意：在打印机上关闭mDNS协议后，Ubuntu19.04 & Ubuntu20.04都无法获得该打印机的ipp信息。
