@@ -90,3 +90,33 @@ Of the many properties a good service discovery protocol needs to have, three of
 1. The ability to query for services of a certain type in a certain logic domain, and receive in response a list of named instance. (network browsing or "Service Instance Enumeration")
 1. Given a particular named instance, the ability to efficiently resolve that instance name to the required information a client needs to actually use the service, i.e., IP address and port number, at the very least (Service Instance Resolution)
 1. Instance names should be relatively persistent.
+
+# 3. 思考的一些问题<br>
+1. ipp-usb是如何通过USB获取DNS-SD name的？难道是因为USB也可以传递UDP package？<br>
+    A： 并不是的，ipp-usb只是通过USB/IPP获取了DeviceName，然后自己发布了一下IPP/eSCL protocol。<br>
+
+2. 既然ipp-usb自己发布了ipp/eSCL protocol，那么该协议又可以通过mDNS/DNS-SD被找到，那么就是说本机肯定开了5353端口用来接收DNS package，那么该5353端口是谁开的？<br>
+    A：是Avahi-daemon开的<br>
+`  # netstat -lntup`<br>
+`Active Internet connections (only servers)`<br>
+`Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    `<br>
+`tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN      903/systemd-resolve `<br>
+`tcp        0      0 127.0.0.1:631           0.0.0.0:*               LISTEN      951/cupsd           `<br>
+`tcp6       0      0 ::1:631                 :::*                    LISTEN      951/cupsd           `<br>
+`udp        0      0 0.0.0.0:57300           0.0.0.0:*                           917/avahi-daemon: r `<br>
+`udp        0      0 127.0.0.53:53           0.0.0.0:*                           903/systemd-resolve `<br>
+`udp        0      0 192.168.152.140:68      0.0.0.0:*                           948/NetworkManager  `<br>
+`udp        0      0 0.0.0.0:631             0.0.0.0:*                           990/cups-browsed    `<br>
+`udp        0      0 0.0.0.0:5353            0.0.0.0:*                           917/avahi-daemon: r `<br>
+`udp6       0      0 :::5353                 :::*                                917/avahi-daemon: r `<br>
+`udp6       0      0 :::60783                :::*                                917/avahi-daemon: r `<br>
+
+3.mDNS & DNS-SD<br><br>
+**mDNS: multicast Domain Name System**<br>
+mDNS像是一种通路连接的规范：Server开了5353端口来监听UDP package。client发送UDP package到组播地址（224.0.0.251），Server发送UDP response包。<br>
+`Multicast DNS (mDNS) provides a naming service system that is easy to set up and maintain, for computers on a local link. All participating network devices on the same local link perform standard DNS functions, using multicast DNS rather than unicast, and do not need a unicast DNS server. For administrators, the primary advantage of mDNS is that no unicast DNS server needs to be maintained on the local network. There is no need, for example, to update and maintain host names in files to resolve hostname to IP address for devices on the local link that are using mDNS.`<br><br>
+**DNS-SD: Domain Name System Service Discovery**<br>
+DNS-SD更像是一种数据规范：利用mDNS这样的通道来获取一些信息，这些信息包含了该系统（开通了mDNS服务的系统）上开通了哪些其他服务（HTTP, IPP,IPPS），以及这些服务对应的端口等。<br>
+`Network services include printing, file transfer, music sharing, servers for photo, document and other file sharing, and services provided by other local devices. DNS service discovery support in the Solaris OS includes open source framework and tools from Apple to enable applications to advertise and discover network services, using DNS on the Solaris OS.`
+
+`For users, network service discovery makes computing easier by enabling users to browse for services on the network, rather than needing to find the service manually. Existing standards, and work done by other companies and groups, assure that cross-platform support is available. `<br>
