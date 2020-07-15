@@ -93,7 +93,7 @@ Of the many properties a good service discovery protocol needs to have, three of
 
 # 3. 思考的一些问题<br>
 1. ipp-usb是如何通过USB获取DNS-SD name的？难道是因为USB也可以传递UDP package？<br>
-    A： 并不是的，ipp-usb只是通过USB/IPP获取了DeviceName，然后自己发布了一下IPP/eSCL protocol。<br>
+    A： 并不是的，ipp-usb只是通过IPP属性"printer-dns-sd-name"获取了DNS-SD，然后自己发布了一下IPP/eSCL protocol。<br>
 
 2. 既然ipp-usb自己发布了ipp/eSCL protocol，那么该协议又可以通过mDNS/DNS-SD被找到，那么就是说本机肯定开了5353端口用来接收DNS package，那么该5353端口是谁开的？<br>
     A：是Avahi-daemon开的<br>
