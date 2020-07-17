@@ -23,7 +23,7 @@ Example: If a SRV-cognizant LDAP client wants to discover a LDAP server that sup
    `port = [60000]`<br>
    `txt = ["rfo=ipp/faxout" "Fax=T" "Duplex=T" "PaperMax=tabloid-A3" "URF=CP255,DM1,PQ4,RS300,W8-16,FN3-4-20-21-22-23-28-29-30-31-8-10-93-5-74-75-76-77-82-83-84-85,IS1-4,OB10-42-40-41-43,V1.4" "pdl=application/octet-stream,image/urf,image/jpeg,application/pdf" "product=(iR-ADV 4545/4551)" "ty=iR-ADV 4545/4551" "note=qa11" "Color=F" "kind=document,envelope,postcard" "mopria-certified=2.0" "UUID=0fabc07e-30fd-391d-4bbb-00a953485c6d" "adminurl=http://127.0.0.1:60000/rps/airprint" "qtotal=1" "txtvers=1" "priority=60" "usb_MDL=iR-ADV 4545/4551 UFR II" "usb_MFG=Canon" "rp=ipp/print"]`<br><br>
 "pdl-datastream"<br>
-Many printer vendors send their own proprietary page description language (PDL) data over a TCP connection to TCP port 9100, herein referred to generically as the "pdl-datastream" protol
+Many printer vendors send their own proprietary page description language (PDL) data over a TCP connection to TCP port 9100, herein referred to generically as the "pdl-datastream" protol<br>
 `= enp1s0 IPv4 Canon MF745C/746                              PDL Printer          local`<br>
    `hostname = [Canoncf9d6c.local]`<br>
    `address = [172.16.9.44]`<br>
