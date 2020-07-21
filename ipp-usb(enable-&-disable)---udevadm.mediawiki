@@ -96,3 +96,6 @@ ipp-usb不启动的时候，保留Alt=0的interface转成了devpath（三个devp
      1       1      0   7      1       2
      1       1      1   7      1       4
      1       2      0   7      1       2
+
+What about userspace (usbfs) drivers?
+When the driver is usbfs, it basically means a userspace (non-kernel) program is functioning as the driver. 
