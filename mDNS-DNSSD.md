@@ -10,7 +10,7 @@ This mechanism is referred to as DNS-based Service Discovery or DNS-SD.
 # 1. Introduction
 A particular service instance can be described using
 * A DNS SRV<br>
-The SRV record has a name of the form '\<Instance\>.\<Service\>.\<Domain>\' and gives the target host and port where the service instance can be 
+The SRV (service) record has a name of the form '\<Instance\>.\<Service\>.\<Domain>\' and gives the target host and port where the service instance can be 
 reached.
 Example: If a SRV-cognizant LDAP client wants to discover a LDAP server that supports TCP protocol and provides LDAP service for the domain example.com., it does a lookup of _ldap._tcp.example.com<br>
 `=     lo IPv4 iR-ADV 4545/4551 UFR II                       _uscan._tcp          local`<br>
@@ -64,7 +64,7 @@ IPP Printer<br>
    `port = [631]`<br>
    `txt = ["mopria-certified=1.3" "print_wfds=T" "rfo=ipp/faxout" "kind=document,envelope,postcard" "URF=ADOBERGB24,CP255,DM1,PQ4,RS300,SRGB24,W8-16,FN3,IS1-4,OB10-40,V1.4" "Fax=T" "Scan=T" "TLS=1.2" "usb_CMD=LIPSLX,CPCA" "UUID=6d4ff0ce-6b11-11d8-8020-f4a997cf9d6c" "PaperMax=legal-A4" "Punch=0" "Staple=F" "Sort=F" "Collate=F" "Bind=F" "PaperCustom=T" "Duplex=T" "Copies=T" "Color=T" "TBCP=F" "Binary=F" "Transparent=F" "usb_MDL=MF745C/746C" "usb_MFG=Canon" "adminurl=http://Canoncf9d6c.local:80/airprint.html" "pdl=application/octet-stream,image/urf,image/pwg-raster,image/jpeg,application/pdf" "product=(CNMF745C/746C)" "ty=Canon MF745C/746C" "priority=10" "qtotal=1" "note=dev" "rp=ipp/print" "txtvers=1"]`<br>
 
-* A DNS TXT<br>
+* A DNS TXT (text)<br>
 The DNS TXT record of the same name gives additional information about this instance, in a structured form using key/value pairs.<br>
 A DNS TXT record can be up to 65535 (0XFFFF) bytes long. Te total length is indicated by the length given in the source record header in the DNS message.<br>
 When using Multicast DNS, the maximum packet size is 9000 bytes, including the IP header, UDP header, and DNS message header, which impose an upper limit on the size of TXT records of about 8900 bytes.<br>
