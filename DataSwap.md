@@ -1,0 +1,1 @@
+http://avahi.org/doxygen/html/index.html#daemon_dies
